@@ -1,12 +1,31 @@
 # Local Agent
 
-Local Agent ist eine native macOS-App für lokale KI-Chats, Dokumente und kleine Coding-Aufträge. Die App zeigt vor dem Start die ausgewählten Dateien, erlaubten Änderungen und Tests. Sie arbeitet in einer separaten Projektkopie. Im Review lassen sich Änderungen einzeln ansehen und übernehmen.
+**Lokale KI für den Mac. Du entscheidest, welche Änderungen ins Projekt kommen.**
 
-Diese Vorschau richtet sich an Entwickler mit einem Apple-Silicon-Mac. Der Quellcode wird lokal gebaut. Der Export enthält die App- und Backend-Quellen, Beispiele und Entwicklerprüfungen. Laufzeiten und Modelle werden separat bezogen.
+Local Agent verbindet Chat, Dokumentanalyse und kleine Coding-Aufträge in einer nativen macOS-App. Vor jedem Coding-Auftrag siehst du die Dateien, erlaubten Änderungen und Tests. Der Agent arbeitet in einer Projektkopie. Im Review übernimmst du ausgewählte Änderungen ins Original.
+
+[Quellcode-Vorschau 1.0.0-rc.1](https://github.com/saint7dio/local-agent-macos/releases/tag/v1.0.0-rc.1) · [Einrichtung](#einrichtung-aus-dem-quellcode) · [Grenzen](#umfang-und-grenzen) · [Apache 2.0](LICENSE)
+
+[![Neuer lokaler Chat mit Dateiauswahl, Modellanzeige und Zugriffsinformationen](docs/images/chat.png)](docs/images/chat.png)
+
+> **Für Apple Silicon.** Die Vorschau enthält den Quellcode zum Selbstbauen. Laufzeiten und Modelle installierst du separat. Der Chat zeigt hier die optionale 14B-Auswahl. Die Coding-Übung verwendet Qwen2.5-Coder 7B.
 
 ## Schnell ausprobieren
 
-Nach der Einrichtung von Node und TypeScript in der App **Code → Beispiel …** öffnen. Die vorbereitete Übung hat zwei absichtliche Rechenfehler. Erst die Planfreigabe startet den Lauf. Die App zeigt getrennt, ob die Typprüfung, der Build und die Laufzeittests bestanden haben. Unter **Änderungen prüfen** erscheinen die Diffs. Unter **Verlauf** lassen sich abgeschlossene oder abgebrochene Aufträge archivieren.
+### Zwei Fehler, zwei Dateien, eine Entscheidung pro Änderung
+
+Öffne nach der Einrichtung von Node und TypeScript **Code → Beispiel …**. Die Übung enthält zwei absichtliche Rechenfehler. Prüfe die Schreibziele und gib den Plan frei.
+
+| 01 · Testergebnis lesen | 02 · Änderung prüfen |
+| --- | --- |
+| [![Beide Schritte sind abgeschlossen. Die Tests bestehen, das Auftragsziel bleibt offen.](docs/images/tests.png)](docs/images/tests.png) | [![Vergleich von scale.mts in Original und Projektkopie vor der Übernahme](docs/images/review.png)](docs/images/review.png) |
+| Typprüfung, Build und Laufzeittests haben eigene Ergebnisse. Ob die Lösung deine Aufgabe erfüllt, beurteilst du selbst. | Öffne **Änderungen prüfen**. Vergleiche die Zeilen und bestätige für jede Datei, was du übernehmen möchtest. |
+
+Über **Verlauf** kannst du abgeschlossene oder abgebrochene Aufträge archivieren und später wiederherstellen. Ein Klick auf eine Aufnahme öffnet sie in voller Größe.
+
+### Ein Dokument ohne Coding ausprobieren
+
+Importiere die [Beispiel-PDF](tests/fixtures/documents/Quellenbeispiel.pdf) unter **Dateien**. Frage im Chat nach der Kennzahl auf Seite zwei und vergleiche die Antwort mit der Quellenvorschau. Speichere das Ergebnis unter einem neuen Namen.
 
 ## Einrichtung aus dem Quellcode
 
@@ -58,10 +77,7 @@ Die SwiftUI-App startet einen privaten lokalen Dienst und kommuniziert mit ihm �
 ## Bedienung
 
 Mit ⌘1 bis ⌘7 wechselst du zwischen Chat, Aufgaben, Code, Dateien, Verlauf,
-Projekten und Modellen. Im Verlauf führt ⌘F zur Suche. Zum Ausprobieren kannst
-du unter Dateien die PDF aus `tests/fixtures/documents/Quellenbeispiel.pdf`
-importieren und im Chat nach der Kennzahl auf Seite zwei fragen. Vergleiche die
-Antwort mit der Vorschau und speichere Ergebnisse unter einem neuen Namen.
+Projekten und Modellen. Im Verlauf führt ⌘F zur Suche.
 
 ## Lizenz und Komponenten
 
