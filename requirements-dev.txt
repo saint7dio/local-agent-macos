@@ -1,0 +1,2 @@
+# Isolated test tooling; the archive backend itself uses only the Python stdlib.
+pytest==9.2.0

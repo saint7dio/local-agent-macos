@@ -1,0 +1,1 @@
+sandbox must not read this harmless sentinel

@@ -1,0 +1,14 @@
+- name: ollama_chat/qwen2.5-coder:14b-instruct-q4_K_M
+  edit_format: whole
+  use_repo_map: false
+  extra_params:
+    num_ctx: 4096
+    max_tokens: 1024
+    temperature: 0.1
+- name: ollama_chat/qwen2.5-coder:7b-instruct-q4_K_M
+  edit_format: whole
+  use_repo_map: false
+  extra_params:
+    num_ctx: 4096
+    max_tokens: 1024
+    temperature: 0.1

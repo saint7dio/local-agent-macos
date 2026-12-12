@@ -1,0 +1,11 @@
+runtime/
+state/
+models/
+logs/
+demo/
+__pycache__/
+*.pyc
+evidence/*installed.json
+evidence/jobs/
+
+desktop/build/

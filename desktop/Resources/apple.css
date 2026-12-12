@@ -1,0 +1,22 @@
+:root { color-scheme: dark; --agent-bg:#0a0a0c; --agent-text:#ededf0; --agent-panel:rgba(22,22,26,.78); --agent-line:rgba(255,255,255,.13); }
+html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] { background:var(--agent-bg) !important; color:var(--agent-text) !important; }
+body, input, textarea, button, select { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; }
+body { -webkit-font-smoothing:antialiased; }
+body:has(details) { max-width:1100px; margin:28px auto; padding:0 28px; }
+body:has(details) h1 { font-size:25px; font-weight:600; letter-spacing:-.5px; }
+details, [data-testid="stChatMessage"] { background:var(--agent-panel) !important; border:1px solid var(--agent-line) !important; border-radius:12px !important; color:var(--agent-text) !important; }
+details { padding:20px; margin:18px 0; }
+summary { cursor:pointer; font-weight:600; }
+[data-testid="stSidebar"], [data-testid="stBottomBlockContainer"] { background:rgba(14,14,18,.85) !important; -webkit-backdrop-filter:blur(20px); backdrop-filter:blur(20px); }
+[data-testid="stHeader"] { background:rgba(10,10,12,.95) !important; }
+textarea, input, [data-testid="stChatInput"] { background:#151518 !important; color:var(--agent-text) !important; border-radius:10px !important; }
+button { border-radius:10px; }
+pre, code, [data-testid="stCode"] { font-family:ui-monospace,SFMono-Regular,Menlo,monospace !important; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.6; }
+a { color:#c0a0ff !important; }
+:focus-visible { outline:2px solid #c0a0ff !important; outline-offset:3px; }
+.reduce-transparency [data-testid="stSidebar"], .reduce-transparency [data-testid="stBottomBlockContainer"], .reduce-transparency details, .reduce-transparency [data-testid="stChatMessage"] { background:#151518 !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+.increase-contrast { --agent-line:rgba(255,255,255,.6); --agent-text:#fff; }
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+@media (prefers-reduced-transparency:reduce) { [data-testid="stSidebar"], [data-testid="stBottomBlockContainer"] { -webkit-backdrop-filter:none; backdrop-filter:none; background:#151518 !important; } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }

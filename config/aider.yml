@@ -1,0 +1,22 @@
+model: ollama_chat/qwen2.5-coder:7b-instruct-q4_K_M
+edit-format: whole
+analytics-disable: true
+check-update: false
+show-release-notes: false
+auto-commits: true
+dirty-commits: false
+attribute-author: false
+attribute-committer: false
+gitignore: false
+add-gitignore-files: false
+suggest-shell-commands: false
+detect-urls: false
+disable-playwright: true
+auto-lint: false
+auto-test: true
+test-cmd: python ../scripts/run_tests.py
+map-tokens: 0
+max-chat-history-tokens: 512
+chat-language: German
+commit-language: German
+timeout: 300
